@@ -69,8 +69,6 @@ Through this project, I practiced:
 
 Created as part of my Java programming learning journey.
 
-**GitHub:** [YOUR-GITHUB-USERNAME](https://github.com/YOUR-USERNAME)
-
 ---
 
 ⭐ If you like this beginner project, feel free to star the repository!
